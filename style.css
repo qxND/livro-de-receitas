@@ -1,0 +1,124 @@
+/* Reset básico para limpar a sujeira do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Paleta de Cores Acolhedora */
+:root {
+    --fundo: #FFF8F0; /* Um creme bem suave, cor de baunilha */
+    --texto-principal: #2D241E; /* Marrom escuro, quase preto, descansa a vista */
+    --destaque: #D96C32; /* Cor de canela/laranja quente */
+    --fundo-card: #FFFFFF;
+    --riscado: #A8A09A;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto-principal);
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    font-size: 18px; /* Fonte grande, pensando nos 60+ */
+}
+
+.container {
+    max-width: 600px; /* Mantém estreito igual a tela do celular */
+    margin: 0 auto;
+    background-color: var(--fundo-card);
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* Sombra elegante */
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px dashed #EEDCC6;
+    padding-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Lora', serif;
+    color: var(--destaque);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: 'Lora', serif;
+    color: var(--destaque);
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 1.1rem;
+    color: #665A51;
+}
+
+.dica {
+    font-size: 0.9rem;
+    background-color: #FFF0E6;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    color: var(--destaque);
+    font-weight: 600;
+}
+
+/* Estilo das Listas (Ingredientes) */
+ul {
+    list-style-type: none; /* Tira as bolinhas chatas */
+}
+
+ul li {
+    padding: 12px 15px;
+    background-color: var(--fundo);
+    margin-bottom: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+ul li:hover {
+    border-color: var(--destaque);
+}
+
+/* Classe dinâmica que o JavaScript vai usar */
+ul li.marcado {
+    text-decoration: line-through;
+    color: var(--riscado);
+    background-color: #f0f0f0;
+    opacity: 0.7;
+}
+
+/* Estilo do Preparo */
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+strong {
+    color: var(--destaque);
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: var(--riscado);
+}
